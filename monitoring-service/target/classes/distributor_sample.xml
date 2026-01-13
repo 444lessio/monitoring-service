@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<distributors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="distributors.xsd">
+    <distributor>
+        <id>D-100</id>
+        <city>Roma</city>
+        <status>Active</status>
+        <latitude>41.9028</latitude>
+        <longitude>12.4964</longitude>
+    </distributor>
+    <distributor>
+        <id>D-101</id>
+        <city>Milano</city>
+        <status>Broken</status>
+        <latitude>45.4642</latitude>
+        <longitude>9.1900</longitude>
+    </distributor>
+</distributors>

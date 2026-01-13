@@ -1,0 +1,12 @@
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\config\CorsFilter.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\config\RestApplication.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\controller\HeartbeatController.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\controller\MachineController.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\controller\MapController.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\controller\SyncController.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\dto\DistributorDTO.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\entity\Distributor.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\repository\DistributorRepository.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\service\HeartbeatScheduler.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\service\MachineService.java
+C:\Users\Utente\Desktop\UNI\WEB SISTEM\monitoring-service\monitoring-service\src\main\java\com\beanhub\monitoring\service\MonitoringService.java

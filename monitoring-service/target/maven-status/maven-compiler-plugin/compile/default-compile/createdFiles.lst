@@ -1,0 +1,12 @@
+com\beanhub\monitoring\controller\HeartbeatController.class
+com\beanhub\monitoring\controller\MapController.class
+com\beanhub\monitoring\repository\DistributorRepository.class
+com\beanhub\monitoring\controller\SyncController.class
+com\beanhub\monitoring\service\MachineService.class
+com\beanhub\monitoring\config\CorsFilter.class
+com\beanhub\monitoring\entity\Distributor.class
+com\beanhub\monitoring\service\HeartbeatScheduler.class
+com\beanhub\monitoring\config\RestApplication.class
+com\beanhub\monitoring\controller\MachineController.class
+com\beanhub\monitoring\dto\DistributorDTO.class
+com\beanhub\monitoring\service\MonitoringService.class
